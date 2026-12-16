@@ -7,7 +7,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-2f855a.svg)](LICENSE)
 [![Agent Skill](https://img.shields.io/badge/Agent-Skill-4c6ef5.svg)](SKILL.md)
 
-![KnowledgeFlow Chat 知识树对话效果图](docs/preview.png)
+![KnowledgeFlow Chat 在 Codex 中的知识树回复实测](docs/preview.png)
 
 ```text
 分布式缓存上线方案
@@ -81,11 +81,11 @@ Codex 的技能不是自定义 `/` 斜杠命令。支持 `$` 引用的界面也�
 恢复正常回复。
 ```
 
-## 实际运行截图
+## 实测对比
 
-在 Codex 中发送 `knowledgeflow-chat` 后，技能被加载，后续回答直接以知识树结构呈现：
+顶部截图是启用 `knowledgeflow-chat` 后，Codex 对微服务治理问题的知识树回复。下图是同一问题保持普通分段回复时的实测效果：
 
-![Codex 中调用 knowledgeflow-chat 的真实回复](docs/codex-terminal.png)
+![未启用知识树时的普通回复实测](docs/codex-terminal.png)
 
 隐式触发由宿主 Agent 根据技能描述和当前请求决定。若想尽量降低误触发，可在 `agents/openai.yaml` 添加：
 
