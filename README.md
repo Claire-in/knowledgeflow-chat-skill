@@ -81,6 +81,12 @@ Codex 的技能不是自定义 `/` 斜杠命令。支持 `$` 引用的界面也�
 恢复正常回复。
 ```
 
+## 实际运行截图
+
+在 Codex 中发送 `knowledgeflow-chat` 后，技能被加载，后续回答直接以知识树结构呈现：
+
+![Codex 中调用 knowledgeflow-chat 的真实回复](docs/codex-terminal.png)
+
 隐式触发由宿主 Agent 根据技能描述和当前请求决定。若想尽量降低误触发，可在 `agents/openai.yaml` 添加：
 
 ```yaml
@@ -105,7 +111,9 @@ Skill 只规定被调用后的行为，不能单独保证每个新对话都自�
 knowledgeflow-chat/
 |-- SKILL.md
 |-- agents/openai.yaml
-|-- docs/preview.png
+|-- docs/
+|   |-- codex-terminal.png
+|   `-- preview.png
 |-- examples/
 |   |-- AGENTS.md.snippet
 |   `-- replies.md
