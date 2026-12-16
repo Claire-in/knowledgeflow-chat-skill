@@ -23,8 +23,8 @@ def check_frontmatter(text: str) -> None:
     if len(parts) != 3:
         fail("SKILL.md 的 YAML frontmatter 未正确闭合。")
     lines = {line.split(":", 1)[0]: line.split(":", 1)[1].strip() for line in parts[1].splitlines() if ":" in line}
-    if lines.get("name") != "ktree":
-        fail("SKILL.md 的 name 必须为 ktree。")
+    if lines.get("name") != "knowledgeflow-chat":
+        fail("SKILL.md 的 name 必须为 knowledgeflow-chat。")
     if not lines.get("description"):
         fail("SKILL.md 缺少 description。")
 
@@ -32,8 +32,8 @@ def check_frontmatter(text: str) -> None:
 def check_interface() -> None:
     path = ROOT / "agents" / "openai.yaml"
     text = path.read_text(encoding="utf-8")
-    if "$ktree" not in text:
-        fail("agents/openai.yaml 的 default_prompt 必须提及 $ktree。")
+    if "$knowledgeflow-chat" not in text:
+        fail("agents/openai.yaml 的 default_prompt 必须提及 $knowledgeflow-chat。")
     match = re.search(r'short_description:\s*"([^"]+)"', text)
     if not match or not 25 <= len(match.group(1)) <= 64:
         fail("short_description 必须为 25–64 个字符。")
