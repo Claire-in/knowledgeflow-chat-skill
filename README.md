@@ -7,6 +7,8 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-2f855a.svg)](LICENSE)
 [![Agent Skill](https://img.shields.io/badge/Agent-Skill-4c6ef5.svg)](SKILL.md)
 
+![KnowledgeFlow Chat 知识树对话效果图](docs/preview.png)
+
 ```text
 分布式缓存上线方案
 ├─ 一致性
@@ -103,6 +105,7 @@ Skill 只规定被调用后的行为，不能单独保证每个新对话都自�
 knowledgeflow-chat/
 |-- SKILL.md
 |-- agents/openai.yaml
+|-- docs/preview.png
 |-- examples/
 |   |-- AGENTS.md.snippet
 |   `-- replies.md
