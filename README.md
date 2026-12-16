@@ -1,6 +1,8 @@
-# KnowledgeFlow Chat Skill
+# KTree（KnowledgeFlow Chat）
 
 让 Agent 在日常对话中默认用**知识树结构**回答，而不是只在整理资料时才画树。它约束回复如何组织，不生成文件，也不会把代码、命令或表格拆成树枝。
+
+> v1.1.0 起技能名缩短为 `ktree`，调用方式是 `$ktree`。仓库名称保持不变，原有整理工具 `knowledgeflow` 不受影响。
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-2f855a.svg)](LICENSE)
 [![Agent Skill](https://img.shields.io/badge/Agent-Skill-4c6ef5.svg)](SKILL.md)
@@ -35,19 +37,19 @@
 | 技能 | 用途 | 输出 |
 | --- | --- | --- |
 | [`knowledgeflow`](https://github.com/Claire-in/knowledgeflow-skill) | 把长对话或资料整理成知识树文件 | `knowledge-tree.json`、交互 HTML 画布 |
-| `knowledgeflow-chat` | 在日常对话中组织回复结构 | 直接在聊天中以知识树格式回复 |
+| `ktree` | 在日常对话中组织回复结构 | 直接在聊天中以知识树格式回复 |
 
-当用户明确要求导出或保存知识树时，交给 `knowledgeflow`；普通对话继续遵守 `knowledgeflow-chat` 的回复格式。
+当用户明确要求导出或保存知识树时，交给 `knowledgeflow`；普通对话继续遵守 `ktree` 的回复格式。
 
 ## 安装
 
 ### Codex
 
 ```bash
-git clone https://github.com/Claire-in/knowledgeflow-chat-skill.git ~/.codex/skills/knowledgeflow-chat
+git clone https://github.com/Claire-in/knowledgeflow-chat-skill.git ~/.codex/skills/ktree
 ```
 
-也可以下载 Release 中的 `knowledgeflow-chat-skill.zip`，解压到 `~/.codex/skills/`，确保最终存在 `~/.codex/skills/knowledgeflow-chat/SKILL.md`。
+也可以下载 Release 中的 `ktree-skill.zip`，解压到 `~/.codex/skills/`，确保最终存在 `~/.codex/skills/ktree/SKILL.md`。
 
 其他支持 `SKILL.md` 的 Agent Skills 运行时，可将本仓库复制到对应的 skills 目录。
 
@@ -56,8 +58,10 @@ git clone https://github.com/Claire-in/knowledgeflow-chat-skill.git ~/.codex/ski
 显式开启：
 
 ```text
-$knowledgeflow-chat 用知识树回复我接下来的问题。
+$ktree 用知识树回复我接下来的问题。
 ```
+
+Codex 的 Skill 用 `$` 调用，不走 `/` 斜杠命令。
 
 也可以直接说：
 
@@ -92,7 +96,7 @@ Skill 只规定被调用后的行为，不能单独保证每个新对话都自�
 ## 目录
 
 ```text
-knowledgeflow-chat-skill/
+ktree/
 |-- SKILL.md
 |-- agents/openai.yaml
 |-- examples/
