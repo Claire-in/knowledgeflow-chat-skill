@@ -1,0 +1,4 @@
+interface:
+  display_name: "KnowledgeFlow Chat"
+  short_description: "在日常对话中默认用知识树结构回复，并支持随时恢复普通对话格式"
+  default_prompt: "使用 $knowledgeflow-chat 以知识树结构回复我接下来的问题。"
